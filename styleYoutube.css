@@ -1,0 +1,174 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding-left: 32px;
+    padding-right: 32px;
+
+}
+.item_header{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+
+}
+#pesquisar{
+    width: 500px;
+    height: 35px;
+    border: 1px solid grey;
+    outline: none;
+    border-radius: 20px;
+}
+#botao_login{
+    color: rgb(57, 57, 214);
+    border: 1px solid rgb(57, 57, 214);
+    background-color: white;
+    border-radius: 20px;
+    padding: 8px;
+    transition: all 0.3s ease;
+}
+#botao_login:hover{
+    transform: scale(1.08);
+}
+#logo{
+    width: 100px;
+    height: auto;
+}
+
+
+main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    margin: 5px;
+    
+}
+
+aside{
+    width: 5%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 50px;
+    margin-top: 16px;
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.text_icon{
+    font-size: 12px;
+}
+#principal{
+    width: 92%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+}
+#navegacao{
+    display: flex;
+    flex-direction: row;
+    height: 45px;
+    gap: 15px;
+    justify-content: space-around;
+}
+.botao_navegacao{
+    height: 26px;
+    width: auto;
+    padding: 16px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.botao_navegacao:hover{
+    background-color: black;
+    color: white;
+    transform: scale(1.03);
+}
+
+
+
+#conteudo{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}
+
+.video{
+    width: 280px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+}
+.foto{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.blocos{
+    width: 300px;
+    height: auto;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+h4{
+    font-size: 12px;
+}
+
+
+.descricoes{
+    display: flex;
+    flex-direction: column;
+}
+.descricoes_superior{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 5px;
+}
+.descricoes_inferior{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 5px;
+    margin-left: 32px;
+}
+.text_desc{
+    color: grey;
+    font-size: 10px;
+}
